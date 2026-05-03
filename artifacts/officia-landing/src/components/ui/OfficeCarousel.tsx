@@ -49,7 +49,7 @@ export default function OfficeCarousel({ slides }: OfficeCarouselProps) {
           {slides.map((slide, index) => (
             <div
               key={index}
-              className={`relative min-w-0 shrink-0 rounded-2xl overflow-hidden transition-all duration-400 ease-in-out
+              className={`relative min-w-0 shrink-0 rounded-2xl overflow-hidden transition-all duration-[400ms] ease-in-out
                 flex-[0_0_100%] md:flex-[0_0_60%]
                 ${getSlideClass(index)}`}
               style={{ height: "clamp(260px, 38vw, 480px)" }}
