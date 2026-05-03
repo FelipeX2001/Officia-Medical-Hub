@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "1DiN0oWcKjucWf3ntn4SD"
+uri = "file://artifacts/officia-landing/src/assets/images/hero-reception.png"
+type = "image"
+title = "Modern medical coworking reception"
+
+[[generated]]
+id = "2pId-HmM6-l-mmzuFuS-F"
+uri = "file://artifacts/officia-landing/src/assets/images/medical-room.png"
+type = "image"
+title = "Modern medical exam room"
+
+[[generated]]
+id = "KRlRLTEnDSiKPv9ECHdEN"
+uri = "file://artifacts/officia-landing/src/assets/images/dental-room.png"
+type = "image"
+title = "Modern dental operatory"
