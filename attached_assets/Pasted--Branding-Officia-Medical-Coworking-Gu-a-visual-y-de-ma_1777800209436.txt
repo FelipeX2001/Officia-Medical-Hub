@@ -1,0 +1,177 @@
+# Branding — Officia Medical Coworking
+
+> Guía visual y de marca para mantener consistencia en la landing y en cualquier interfaz derivada del producto.
+
+---
+
+## 🖼️ Logo
+
+- **URL:** [https://i.postimg.cc/MKFFgLrm/Logo-Officia-jpg.png](https://i.postimg.cc/MKFFgLrm/Logo-Officia-jpg.png)
+- **Uso recomendado:**
+  - Ancho aproximado: **192 px** (clase Tailwind `w-48`).
+  - Aplicar `mix-blend-multiply` para integrarse al fondo crema.
+  - Usar `referrerPolicy="no-referrer"` (la imagen está hospedada en postimg).
+
+```html
+<img
+  src="https://i.postimg.cc/MKFFgLrm/Logo-Officia-jpg.png"
+  alt="Officia Medical Coworking"
+  class="w-48 mix-blend-multiply"
+  referrerpolicy="no-referrer"
+/>
+```
+
+---
+
+## 🎨 Paleta de colores
+
+| Token | Hex | Uso principal |
+|---|---|---|
+| **Azul marino Officia** | `#0A192F` | Texto principal, botones primarios, navegación |
+| **Crema (fondo)** | `#F4F1EA` | Fondo global de la app |
+| **Azul institucional** | `#1E3A8A` (`blue-900`) | Acentos, bordes activos, gráficos |
+| **Azul medio** | `#1D4ED8` / `#2563EB` (`blue-700/600`) | Iconos secundarios, links |
+| **Azul claro** | `#0EA5E9` (`sky-500`) | Series de gráficos (citas) |
+| **Verde éxito** | `#10B981` / `#059669` (`emerald-500/600`) | Estado "Disponible / Activo / Confirmada" |
+| **Rojo alerta** | `#EF4444` / `#B91C1C` (`red-500/700`) | Errores, "Revocada", "Cancelada" |
+| **Naranja aviso** | `#F97316` (`orange-500`) | Lista de espera, pendientes |
+| **Gris neutro** | `#6B7280` / `#9CA3AF` | Texto secundario, placeholders |
+
+### Fondo decorativo (body)
+
+Tres gradientes radiales suaves sobre `#F4F1EA`:
+
+- 🔵 Azul claro arriba-izquierda
+- 🍑 Durazno arriba-derecha
+- 🩵 Celeste abajo-centro
+
+Con `background-attachment: fixed`.
+
+```css
+body {
+  background-color: #F4F1EA;
+  background-image:
+    radial-gradient(at top left, rgba(14, 165, 233, 0.15), transparent 50%),
+    radial-gradient(at top right, rgba(251, 146, 60, 0.12), transparent 50%),
+    radial-gradient(at bottom center, rgba(56, 189, 248, 0.15), transparent 50%);
+  background-attachment: fixed;
+}
+```
+
+---
+
+## ✍️ Tipografía
+
+- **Familia:** Montserrat (Google Fonts)
+- **Pesos:** `300, 400, 500, 600, 700`
+- **Fallback:** `ui-sans-serif, system-ui, sans-serif`
+
+### Escala tipográfica
+
+| Uso | Clases |
+|---|---|
+| Títulos de página | `text-2xl sm:text-3xl font-bold` |
+| Subtítulos de panel | `text-lg sm:text-xl font-bold` |
+| Cuerpo | `text-sm` / `text-base` |
+| Auxiliar | `text-xs` con `opacity-70` o `text-gray-500` |
+
+### Import en HTML
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+>
+```
+
+---
+
+## 🧩 Patrones de diseño (utilities)
+
+Definidos en `src/index.css`:
+
+### `.glass-panel` — superficie principal
+Para cards grandes y modales.
+
+```
+bg-white/40 backdrop-blur-md border border-white/50 shadow-xl
+```
+
+### `.glass-card` — tarjetas pequeñas
+Para KPIs e items.
+
+```
+bg-white/60 backdrop-blur-sm border border-white/60 shadow-lg rounded-2xl
+```
+
+---
+
+## 🎯 Convenciones visuales recurrentes
+
+### Esquinas (border-radius)
+- `rounded-2xl` → cards
+- `rounded-3xl` → paneles
+- `rounded-xl` → botones e inputs
+- `rounded-full` → avatares y badges
+
+### Sombras
+- Sombra suave de marca: `shadow-blue-900/20`
+
+### Botón primario
+
+```
+bg-[#0A192F] text-white py-3 px-6 rounded-xl font-medium
+hover:bg-[#0A192F]/90 shadow-lg shadow-[#0A192F]/20
+```
+
+### Inputs
+
+```
+p-3 rounded-xl border border-gray-200 bg-gray-50
+focus:bg-white focus:ring-2 focus:ring-[#0A192F]
+```
+
+### Badges de estado
+Estilo *pill*:
+
+```
+rounded-full px-3 py-1 text-xs font-bold
+```
+
+Con paleta verde / rojo / naranja según el estado.
+
+### Avatares
+Círculo con iniciales sobre `bg-white/50`, borde `border-white/60`.
+
+---
+
+## 📐 Layout y responsive
+
+### Breakpoints (Tailwind por defecto)
+- `sm` → 640 px
+- `md` → 768 px
+- `lg` → 1024 px
+- `xl` → 1280 px
+
+### Mobile first
+- Padding en celdas: `p-3 sm:p-6`
+- Padding en paneles: `p-4 sm:p-8`
+
+### Modales
+- Bottom-sheet en móvil: `items-end sm:items-center`
+- Esquinas redondeadas: `rounded-2xl`
+- Altura: `100dvh` con `safe-area-inset-bottom`
+
+---
+
+## ✅ Checklist rápido para implementar la landing
+
+- [ ] Cargar Montserrat desde Google Fonts.
+- [ ] Aplicar fondo crema `#F4F1EA` con los tres gradientes radiales fijos.
+- [ ] Usar `#0A192F` como color de texto principal y botones primarios.
+- [ ] Implementar `.glass-panel` y `.glass-card` para superficies.
+- [ ] Mantener `rounded-2xl` / `rounded-3xl` / `rounded-xl` según jerarquía.
+- [ ] Logo con `mix-blend-multiply` y `referrerPolicy="no-referrer"`.
+- [ ] Verificar mobile-first: paddings escalonados y modales como bottom-sheet.

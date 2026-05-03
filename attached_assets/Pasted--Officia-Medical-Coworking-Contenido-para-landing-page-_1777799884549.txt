@@ -1,0 +1,347 @@
+# Officia Medical Coworking
+
+> Contenido para landing page. Integra el espacio físico (coworking médico) **+** la plataforma de software propietaria que lo opera. Esa combinación es el principal diferenciador.
+
+---
+
+## 🏷️ Identidad de marca
+
+- **Nombre:** Officia Medical Coworking
+- **Propuesta de valor en una línea:** El primer coworking médico del norte del país con plataforma de gestión clínica y dictado por IA incluidos.
+- **Ubicación corta:** Los Rosales Mz H1 SUB LOTE
+- **Dirección completa:** Calle Los Rosales I-21 — Urb. Miraflores
+
+---
+
+## 🎯 Sección 1 — Hero
+
+**Titular principal:**
+Medical Coworking
+
+**Subtítulo:**
+Consultorios médicos y odontológicos totalmente equipados, operados con tecnología propia: agenda inteligente, expediente clínico digital, odontograma SVG y dictado por voz con IA.
+
+**Subtítulo alternativo (más corto):**
+Tu consultorio, sin la carga administrativa. Tu software clínico, sin licencias adicionales.
+
+**CTAs sugeridos:**
+- Agenda una visita
+- Conoce la plataforma
+
+---
+
+## 🪪 Sección 2 — Identidad
+
+**Título:** Identidad
+
+Primer coworking del norte del país con espacios médicos y odontológicos. Aquí encontrarás varios espacios de trabajo en un solo lugar, atención de profesionales de la salud, networking, sala de capacitaciones o reuniones, cursos y entrenamientos — todo integrado a una **plataforma digital propia** que orquesta agendas, pacientes y expedientes.
+
+---
+
+## 💡 Sección 3 — Filosofía
+
+**Título:** Filosofía
+
+Consultorios independientes con infraestructura moderna y segura diseñados para el crecimiento profesional. Ofrecemos espacios hechos a medida para doctores, con entornos funcionales y acogedores, donde se prioriza la excelencia diaria sin preocuparse por aspectos administrativos **ni tecnológicos**.
+
+---
+
+## ❓ Sección 4 — ¿Por qué alquilar tu consultorio en Officia?
+
+**Título:** Por qué alquilar tu consultorio en un coworking
+
+Beneficios clave (grid de tarjetas con íconos):
+
+- **Calidad:** Oficinas INDEPENDIENTES disponibles sin burocracia, para que puedas concentrarte en la atención del paciente.
+- **Economía:** Reserva una oficina de acuerdo a tu demanda laboral (pago por uso).
+- **Practicidad:** Olvídate de las facturas de luz, cuotas de mantenimiento y renta fija.
+- **Organización:** Cuenta con nuestro propio equipo de limpieza, recepción y secretaría.
+- **Networking:** Accede a una red de profesionales de la salud en un mismo ambiente.
+- **Libertad:** Cita a tus pacientes según tu demanda laboral y estilo de vida.
+- **🆕 Tecnología incluida:** Software clínico, agenda, expedientes y dictado por IA sin costo adicional.
+
+---
+
+## 🚀 Sección 5 — El factor diferenciador: nuestra plataforma de software
+
+**Título:** No solo te damos un consultorio. Te damos un sistema operativo para tu clínica.
+
+**Intro (gancho):**
+Officia Medical Coworking es el único espacio que incluye su propia plataforma de gestión clínica diseñada específicamente para coworkings médicos. Mientras otros coworkings te dan paredes y un escritorio, nosotros te damos un ecosistema digital completo para que tú, tus pacientes, tu equipo y tus aliados trabajen en sincronía.
+
+### Lo que hace única a nuestra plataforma
+
+| Diferenciador | Por qué importa para ti |
+|---|---|
+| 🏥 **Diseñada para coworking médico** | A diferencia de un EMR genérico, está pensada para que múltiples doctores compartan recursos sin ver pacientes ajenos. |
+| 📅 **Agenda y reservas unificadas** | Una sola vista detecta conflictos de doctor y de consultorio en tiempo real. Nada de citas dobles. |
+| 🎨 **Color propio en la agenda** | Cada doctor tiene su paleta personalizada para identificar sus citas de un vistazo. |
+| 🎤 **Dictado clínico por voz con IA** | Dicta la consulta y el odontograma. La IA transcribe, estructura y organiza. Sin teclado. |
+| 🦷 **Odontograma digital SVG** | Editor visual por superficie (FDI 11–48 adulto, 51–85 niño) con diagnósticos por cara o pieza completa. |
+| 🔌 **API pública con tu propia API key** | Automatiza con bots de WhatsApp o integraciones sin exponer datos de otros doctores. |
+| 🔒 **Aislamiento por workspace** | Cada doctor solo ve a sus pacientes y citas. El admin orquesta toda la clínica. |
+| 🧾 **Portal para laboratorios y convenios** | Reciben solicitudes de exámenes y suben resultados sin acceso al expediente completo. |
+| 👤 **Portal del paciente** | Tus pacientes acceden a su expediente, citas, recetas y exámenes desde su propia cuenta. |
+
+---
+
+## 🧠 Sección 6 — Inteligencia Artificial al servicio del doctor
+
+**Título:** Dicta. La IA hace el resto.
+
+Officia incorpora dos flujos de voz completamente seguros (procesados en servidor, sin exponer claves):
+
+### 🩺 Historia clínica por voz
+1. Pulsa el micrófono y dicta la consulta.
+2. La IA transcribe en español con diarización (separa hablantes).
+3. El sistema estructura automáticamente la nota en **Transcripción Literal** y **Anamnesis**.
+4. Tú revisas y guardas. Listo.
+
+### 🦷 Odontograma por voz
+1. Dicta los hallazgos: pieza, superficie, diagnóstico.
+2. La IA convierte tu voz en acciones validadas contra el catálogo de la clínica.
+3. Revisas las acciones propuestas, las aplicas en el odontograma y decides cuándo guardar.
+
+> **🌟 Innovación clave:** el odontograma por voz aprende del catálogo real de la clínica, no de un genérico de internet.
+
+**Tecnologías detrás:** ElevenLabs Scribe (speech-to-text) + Deepseek (estructuración con LLM). Todo procesado en servidor — tus datos clínicos jamás salen sin protección.
+
+---
+
+## 👥 Sección 7 — Una plataforma, cuatro experiencias
+
+**Título:** Cada usuario entra a su propio mundo
+
+| Rol | Qué puede hacer |
+|---|---|
+| 👨‍💼 **Administrador** | Gestiona staff, doctores, espacios, convenios, métricas y todas las API keys. |
+| 👨‍⚕️ **Doctor / Staff** | Ve solo sus pacientes y citas. Edita su agenda, expedientes y API keys. |
+| 🦷 **Odontólogo** | Acceso de doctor + editor de odontograma con dictado por voz. |
+| 🧑 **Paciente** | Ve su expediente, citas, exámenes y medicamentos. |
+| 🧪 **Convenio / Laboratorio** | Recibe solicitudes de exámenes y sube resultados en PDF. |
+
+> Los nuevos usuarios entran con **contraseña temporal de un solo uso** y deben cambiarla en su primer login. Seguridad desde el día uno.
+
+---
+
+## 🩺 Sección 8 — Consultorio Médico
+
+**Título:** Consultorio Médico
+
+**Cada consultorio incluye:**
+Moderno consultorio con aire acondicionado, mobiliario de alto nivel, lavador, muebles de melamina con espejo, 1 escritorio, 1 silla para el doctor, 2 sillas de pacientes, camilla reclinable de 3 posiciones, coche de curaciones con insumos básicos.
+
+**Servicios incluidos:**
+- Secretaría y recepción de pacientes (agendamiento y cobro si el doctor lo solicita)
+- Internet ilimitado por fibra óptica (WiFi)
+- **🆕 Plataforma Officia: software de gestión de clínica y pacientes**
+- **🆕 Historia Clínica digital con dictado por voz e IA**
+- **🆕 Portal del paciente y acceso a API personal**
+- Impresora y papelería de recetas
+- Limpieza y desinfección de cada ambiente
+- Esterilización de instrumentos
+
+**Servicios adicionales:**
+- Lockers de almacenamiento de instrumental
+- Lockers de almacenamiento de equipos
+- Dirección fiscal (a partir de contratos de 12 meses)
+- Tensiómetro, tallímetro, balanza
+
+---
+
+## 🦷 Sección 9 — Consultorio Odontológico
+
+**Título:** Consultorio Odontológico
+
+**Cada consultorio incluye:**
+Moderno consultorio con aire acondicionado, mobiliario de alto nivel, lavador, muebles de melamina con espejo, 1 escritorio, 1 silla para el doctor, 1 silla para acompañante del paciente, unidad dental eléctrica y moderna, pantalla LED con cámara intraoral.
+
+**Servicios incluidos:**
+- Secretaría y recepción de pacientes (agendamiento y cobro si el doctor lo solicita)
+- Internet ilimitado por fibra óptica (WiFi)
+- **🆕 Plataforma Officia: software de gestión de clínica y pacientes**
+- **🆕 Historia Clínica digital con dictado por voz e IA**
+- **🆕 Odontograma digital SVG con dictado por voz**
+- **🆕 Portal del paciente y acceso a API personal**
+- Impresora y papelería de recetas
+- Limpieza y desinfección de cada ambiente
+- Esterilización de instrumentos
+
+**Servicios adicionales:**
+- Rx portátil, RVG portátil, lámpara de luz halógena, ultrasonido (profilaxis)
+- Lockers de almacenamiento de instrumental
+- Lockers de almacenamiento de equipos
+- Dirección fiscal (a partir de contratos de 12 meses)
+- Tensiómetro, tallímetro, balanza
+
+---
+
+## 🔒 Sección 10 — Comodidad y Seguridad
+
+**Título:** Comodidad y Seguridad
+
+- Sistema de seguridad con cámaras y vigilancia
+- Estacionamiento privado a disponibilidad
+- Establecimientos de salud cercanos como EsSalud y clínicas privadas
+- Amplia oferta de cafeterías y restaurantes cercanos
+- Farmacias y principales centros de diagnóstico cerca
+
+---
+
+## 🛋️ Sección 11 — Áreas Comunes
+
+**Título:** Áreas Comunes
+
+- Área de recepción
+- Sala de espera amplia y moderna
+- Stand para venta de productos
+- Área de cafetería (microondas, frigobar)
+- Área de esterilización (autoclave 23 L, lavadora ultrasónica, sistema de purificación de agua, contenedor de residuos, empaquetadora y cortadora, dispensador de jabón)
+- Área de lockers (almacenamiento de instrumentos)
+- Sala para reuniones de equipo con estructura para cursos, capacitaciones y mentorías
+- Estacionamiento para doctores a disponibilidad
+- Espacios instagrameables
+
+---
+
+## ⚙️ Sección 12 — Servicios
+
+**Título:** Servicios
+
+**Texto descriptivo:**
+Te ofrecemos un espacio completo con recepción y office manager, internet fibra óptica, mantenimiento y limpieza constante. Además, cuentas con cafetería, impresiones, salas de reuniones, áreas comunes ideales para relajarte o socializar, soporte IT para resolver problemas técnicos, seguridad garantizada **y nuestra plataforma digital Officia incluida**. Todo diseñado para que trabajes cómodamente y sin preocupaciones. ¡Nos encargamos de todo mientras tú alcanzas tus objetivos!
+
+**Servicios incluidos (grid de íconos):**
+
+| Servicio | Ícono sugerido |
+|---|---|
+| Recepción y Office Manager | 👥 |
+| Internet Fibra Óptica | 📶 |
+| Mantenimiento | 🔧 |
+| Limpieza | 🧴 |
+| Cafetería | ☕ |
+| Impresiones | 🖨️ |
+| Salas de reuniones | 🪑 |
+| Áreas comunes | 🛋️ |
+| Soporte IT | 💻 |
+| Seguridad | 🔒 |
+| **Plataforma Officia (software)** | 🚀 |
+| **Dictado clínico por IA** | 🎤 |
+
+---
+
+## 🛠️ Sección 13 — Funciones de la plataforma (resumen técnico)
+
+**Título:** Todo lo que tu clínica necesita, en un solo software
+
+**Bloques principales (cards o acordeón):**
+
+- **📅 Agenda y reservas**
+  Vistas mensual, semanal y diaria. Detección de conflictos en tiempo real. Click-to-create. Reservas de espacios independientes a las citas clínicas.
+
+- **📊 Dashboard y métricas**
+  KPIs operativos: citas del día, ocupación de espacios, pacientes nuevos. Vista de métricas con gráficos para análisis de la clínica.
+
+- **🏥 Pacientes y expediente clínico**
+  Ficha completa con documento, edad, grupo sanguíneo, alergias, contactos. Anamnesis y notas clínicas versionadas. Medicamentos, exámenes, archivos adjuntos.
+
+- **🦷 Odontograma digital**
+  Editor SVG con notación FDI (adulto y niño). Diagnósticos por superficie o pieza completa. Modo dictado integrado.
+
+- **🎤 Dictado clínico con IA**
+  Historia clínica y odontograma por voz, estructurados automáticamente.
+
+- **🏢 Espacios y convenios**
+  Gestión de consultorios y salas. Portales para laboratorios y aseguradoras.
+
+- **🔔 Notificaciones inteligentes**
+  Por evento: reserva creada, cita actualizada, resultado de examen. Filtradas por rol.
+
+- **🔌 API pública con API Keys**
+  Endpoints REST versionados para integrar bots de WhatsApp, automatizaciones y asistentes virtuales. Documentación interactiva incluida.
+
+- **🔐 Seguridad de extremo a extremo**
+  Sesiones server-side, contraseñas bcrypt, cambio forzado en primer login, scoping por workspace, hash de API keys, validación en cada endpoint.
+
+---
+
+## 🤝 Sección 14 — Sponsors / Aliados estratégicos
+
+**Título:** Sponsors
+
+**Intro:**
+Gracias al respaldo de nuestros aliados estratégicos, hacemos realidad este innovador modelo de coworking.
+
+**Aliados:**
+- **VITIS** — Proveedor de insumos médicos de calidad.
+- **COLGATE** — Líder en cuidado bucal, promoviendo sonrisas saludables.
+- **RX COSMEDENT** — Expertos en soluciones odontológicas modernas (Centro de Diagnóstico Maxilofacial).
+- **RESOCENTRO** — Especialistas en imágenes y diagnósticos médicos de precisión (Centro Avanzado de Resonancia).
+- **ROE LABORATORIO CLÍNICO** — Laboratorio confiable con análisis clínicos de excelencia.
+
+**Cierre:**
+Con su apoyo, garantizamos un entorno de vanguardia que beneficia tanto a los profesionales como a sus pacientes. ¡Bienvenidos a Officia, donde la salud y la innovación se encuentran!
+
+---
+
+## 📍 Sección 15 — Localización y Contacto
+
+**Título:** Localización y Contactos
+
+**Dirección:**
+Calle Los Rosales I-21 — Urb. Miraflores
+Los Rosales Mz H1 SUB LOTE
+
+**Descripción del entorno:**
+Ubicados estratégicamente en Calle Los Rosales I-21 — Urb. Miraflores, Officia Medical Coworking ofrece comodidad y accesibilidad. A pocos minutos de avenidas principales con fácil acceso a transporte público, cerca a hospitales y laboratorios médicos. Un entorno óptimo para que los doctores y pacientes encuentren todo lo que necesiten a su alcance.
+
+**Referencias del mapa:**
+- Hospital Regional José Cayetano Heredia
+- Av. Independencia
+- Av. Luis Montero
+- Av. Guardia Civil
+- Parque Abelardo Quiñones
+- Estadio Miguel Grau
+
+**Contactos:**
+- 📞 Mirella Arellano — **980 514 905**
+- 📞 Renatto Arellano — **969 233 274**
+
+**Redes sociales:** Facebook · Twitter (X) · Instagram
+
+---
+
+## 🎨 Notas para diseño de la landing
+
+**Paleta sugerida:**
+- Negro / fondo oscuro principal
+- Dorado / mostaza para acentos y bordes
+- Blanco para texto principal
+- Tonos madera y mármol blanco/verde como detalles fotográficos
+- **Acento tecnológico:** azul eléctrico o verde menta para destacar las secciones de software/IA
+
+**Tipografía:**
+- Sans-serif moderna y bold para titulares (ej. Inter, Sora, Manrope)
+- Sans-serif regular para cuerpo
+- Mono para snippets de API/código (ej. JetBrains Mono)
+
+**Estructura recomendada de la landing:**
+1. **Hero** con imagen de recepción + titular doble (espacio físico + plataforma) + CTAs
+2. **Identidad + Filosofía** (dos columnas)
+3. **Por qué alquilar** (grid de 7 beneficios con íconos, destacando tecnología)
+4. **🚀 Plataforma Officia** — sección visual con tabla de diferenciadores y mockup de la app
+5. **🧠 IA y dictado por voz** — demo visual del flujo (audio → IA → expediente)
+6. **🦷 Odontograma digital** — preview del editor SVG
+7. **👥 Cuatro portales** — visualización de los roles
+8. **Tipos de consultorio** (Médico / Odontológico) con servicios incluidos actualizados
+9. **Áreas comunes** (galería)
+10. **Servicios incluidos** (grid de íconos, ahora con tecnología)
+11. **Comodidad y seguridad**
+12. **Sponsors / aliados** (logos)
+13. **Mapa + formulario de contacto**
+14. **Footer** con teléfonos, dirección y redes
+
+**Tono editorial:**
+- Profesional y cálido para las secciones del espacio físico.
+- Tech-forward y confiable para las secciones del software.
+- Ambos tonos conviven: "tu consultorio cuidado por personas, tu operación amplificada por tecnología".
