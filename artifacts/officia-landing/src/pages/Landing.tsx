@@ -13,6 +13,7 @@ import Security from "@/components/sections/Security";
 import Sponsors from "@/components/sections/Sponsors";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
+import WhatsAppWidget from "@/components/ui/WhatsAppWidget";
 
 export default function Landing() {
   return (
@@ -34,6 +35,7 @@ export default function Landing() {
         <Contact />
       </main>
       <Footer />
+      <WhatsAppWidget />
     </div>
   );
 }
