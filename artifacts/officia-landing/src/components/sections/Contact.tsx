@@ -1,8 +1,11 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { MapPin, Phone, Facebook, Twitter, Instagram } from "lucide-react";
+import { MapPin, Phone, Facebook, Twitter, Instagram, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Contact() {
+  const [submitted, setSubmitted] = useState(false);
+
   return (
     <section id="contacto" className="py-24 bg-white/40">
       <div className="container mx-auto px-4 md:px-6">
@@ -89,40 +92,60 @@ export default function Contact() {
 
             <div className="glass-panel p-8">
               <h3 className="text-2xl font-bold text-primary mb-6">Envianos un mensaje</h3>
-              <form className="space-y-4">
-                <div>
-                  <input 
-                    type="text" 
-                    placeholder="Tu nombre completo" 
-                    className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent"
-                    data-testid="input-name"
-                  />
-                </div>
-                <div>
-                  <input 
-                    type="text" 
-                    placeholder="Email o Telefono" 
-                    className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent"
-                    data-testid="input-contact"
-                  />
-                </div>
-                <div>
-                  <textarea 
-                    placeholder="En que podemos ayudarte?" 
-                    rows={4}
-                    className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent resize-none"
-                    data-testid="input-message"
-                  ></textarea>
-                </div>
-                <Button 
-                  type="button"
-                  className="w-full bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg py-6 h-auto text-lg mt-2"
-                  data-testid="btn-submit-contact"
-                  onClick={(e) => { e.preventDefault(); alert("Mensaje enviado"); }}
+              {submitted ? (
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.4 }}
+                  className="flex flex-col items-center justify-center py-12 text-center gap-4"
+                  data-testid="form-success"
                 >
-                  Enviar mensaje
-                </Button>
-              </form>
+                  <CheckCircle2 className="w-16 h-16 text-emerald-500" />
+                  <h4 className="text-2xl font-bold text-primary">Mensaje enviado</h4>
+                  <p className="text-primary/70">Nos pondremos en contacto contigo muy pronto. Gracias por escribirnos.</p>
+                  <Button
+                    variant="outline"
+                    className="mt-4 border-primary text-primary hover:bg-primary/5 rounded-xl"
+                    onClick={() => setSubmitted(false)}
+                  >
+                    Enviar otro mensaje
+                  </Button>
+                </motion.div>
+              ) : (
+                <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }}>
+                  <div>
+                    <input 
+                      type="text" 
+                      placeholder="Tu nombre completo" 
+                      className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent"
+                      data-testid="input-name"
+                    />
+                  </div>
+                  <div>
+                    <input 
+                      type="text" 
+                      placeholder="Email o Telefono" 
+                      className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent"
+                      data-testid="input-contact"
+                    />
+                  </div>
+                  <div>
+                    <textarea 
+                      placeholder="En que podemos ayudarte?" 
+                      rows={4}
+                      className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent resize-none"
+                      data-testid="input-message"
+                    ></textarea>
+                  </div>
+                  <Button 
+                    type="submit"
+                    className="w-full bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg py-6 h-auto text-lg mt-2"
+                    data-testid="btn-submit-contact"
+                  >
+                    Enviar mensaje
+                  </Button>
+                </form>
+              )}
             </div>
           </motion.div>
         </div>
