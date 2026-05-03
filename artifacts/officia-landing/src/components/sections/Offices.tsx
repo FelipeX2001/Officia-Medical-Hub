@@ -1,7 +1,42 @@
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
-import medicalRoomImage from "@/assets/images/medical-room.png";
-import dentalRoomImage from "@/assets/images/dental-room.png";
+import OfficeCarousel from "@/components/ui/OfficeCarousel";
+
+const SLIDES = [
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%201/consultoio1%20(1).jpeg", label: "Consultorio 1" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%201/consultoio1%20(2).jpeg", label: "Consultorio 1" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%201/consultoio1%20(3).jpeg", label: "Consultorio 1" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%201/consultoio1%20(4).jpeg", label: "Consultorio 1" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%202/consultoio2%20(1).jpeg", label: "Consultorio 2" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%202/consultoio2%20(2).jpeg", label: "Consultorio 2" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%202/consultoio2%20(3).jpeg", label: "Consultorio 2" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%203/consultoio3%20(1).jpeg", label: "Consultorio 3" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%203/consultoio3%20(2).jpeg", label: "Consultorio 3" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%204/consultoio4.jpg",        label: "Consultorio 4" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%205/consultoio5%20(1).jpeg", label: "Consultorio 5 — Premium", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%205/consultoio5%20(2).jpeg", label: "Consultorio 5 — Premium", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%206/consultoio6%20(1).jpeg", label: "Consultorio 6" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%206/consultoio6%20(2).jpeg", label: "Consultorio 6" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%207/consultoio7%20(1).jpeg", label: "Consultorio 7" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%207/consultoio7%20(2).jpeg", label: "Consultorio 7" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%208/consultoio8%20(1).jpeg", label: "Consultorio 8" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%208/consultoio8%20(2).jpeg", label: "Consultorio 8" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%208/consultoio8%20(3).jpeg", label: "Consultorio 8" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%208/consultoio8%20(4).jpeg", label: "Consultorio 8" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%209/consultoio9%20(1).jpeg", label: "Consultorio 9 — Ejecutivo", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%209/consultoio9%20(2).jpeg", label: "Consultorio 9 — Ejecutivo", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%209/consultoio9%20(3).jpeg", label: "Consultorio 9 — Ejecutivo", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%209/consultoio9%20(4).jpeg", label: "Consultorio 9 — Ejecutivo", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%209/consultoio9%20(5).jpeg", label: "Consultorio 9 — Ejecutivo", premium: true },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2010/consultoio10%20(1).jpeg", label: "Consultorio 10" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2010/consultoio10%20(2).jpeg", label: "Consultorio 10" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2010/consultoio10%20(3).jpeg", label: "Consultorio 10" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2011/consultoio11%20(1).jpeg", label: "Consultorio 11" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2011/consultoio11%20(2).jpeg", label: "Consultorio 11" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2012/consultoio12%20(1).jpeg", label: "Consultorio 12" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2012/consultoio12%20(2).jpeg", label: "Consultorio 12" },
+  { url: "https://storage.googleapis.com/aiclon_images/Officia/CONSULTORIO%2012/consultoio12%20(3).jpeg", label: "Consultorio 12" },
+];
 
 export default function Offices() {
   const medicalServices = [
@@ -35,15 +70,27 @@ export default function Offices() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center max-w-4xl mx-auto mb-16"
+          className="text-center max-w-4xl mx-auto mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">
             Espacios disenados para la excelencia
           </h2>
+          <p className="text-primary/70 text-lg">
+            12 consultorios medicos y odontologicos, totalmente equipados y listos para trabajar.
+          </p>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          viewport={{ once: true }}
+          className="mb-16"
+        >
+          <OfficeCarousel slides={SLIDES} />
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-10">
-          {/* Medical Office */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -51,19 +98,12 @@ export default function Offices() {
             viewport={{ once: true }}
             className="glass-card overflow-hidden flex flex-col h-full"
           >
-            <div className="h-64 sm:h-80 overflow-hidden">
-              <img 
-                src={medicalRoomImage} 
-                alt="Consultorio Medico" 
-                className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-              />
-            </div>
             <div className="p-8 md:p-10 flex flex-col flex-grow">
               <h3 className="text-3xl font-bold text-primary mb-6">Consultorio Medico</h3>
               <p className="text-primary/80 mb-8 leading-relaxed">
                 Moderno consultorio con aire acondicionado, mobiliario de alto nivel, lavador, muebles de melamina con espejo, 1 escritorio, 1 silla para el doctor, 2 sillas de pacientes, camilla reclinable de 3 posiciones, coche de curaciones con insumos basicos.
               </p>
-              
+
               <h4 className="font-bold text-primary mb-4">Servicios Incluidos:</h4>
               <ul className="space-y-3 mb-8 flex-grow">
                 {medicalServices.map((service, idx) => (
@@ -80,7 +120,7 @@ export default function Offices() {
                   </li>
                 ))}
               </ul>
-              
+
               <div className="bg-primary/5 p-5 rounded-xl border border-primary/10">
                 <h4 className="font-bold text-primary mb-2 text-sm uppercase tracking-wide">Adicionales</h4>
                 <p className="text-sm text-primary/70">Lockers, Direccion fiscal (12+ meses), Tensiómetro/tallimetro/balanza.</p>
@@ -88,7 +128,6 @@ export default function Offices() {
             </div>
           </motion.div>
 
-          {/* Dental Office */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -96,19 +135,12 @@ export default function Offices() {
             viewport={{ once: true }}
             className="glass-card overflow-hidden flex flex-col h-full"
           >
-            <div className="h-64 sm:h-80 overflow-hidden">
-              <img 
-                src={dentalRoomImage} 
-                alt="Consultorio Odontologico" 
-                className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-              />
-            </div>
             <div className="p-8 md:p-10 flex flex-col flex-grow">
               <h3 className="text-3xl font-bold text-primary mb-6">Consultorio Odontologico</h3>
               <p className="text-primary/80 mb-8 leading-relaxed">
                 Moderno consultorio con aire acondicionado, mobiliario de alto nivel, lavador, muebles de melamina, 1 escritorio, 1 silla para el doctor, 1 silla acompañante, unidad dental electrica y moderna, pantalla LED con camara intraoral.
               </p>
-              
+
               <h4 className="font-bold text-primary mb-4">Servicios Incluidos:</h4>
               <ul className="space-y-3 mb-8 flex-grow">
                 {dentalServices.map((service, idx) => (
@@ -125,7 +157,7 @@ export default function Offices() {
                   </li>
                 ))}
               </ul>
-              
+
               <div className="bg-primary/5 p-5 rounded-xl border border-primary/10">
                 <h4 className="font-bold text-primary mb-2 text-sm uppercase tracking-wide">Adicionales</h4>
                 <p className="text-sm text-primary/70">Rx portatil, RVG portatil, lampara halogena, ultrasonido, Lockers, Direccion fiscal.</p>
