@@ -55,15 +55,15 @@ export default function Contact() {
               </div>
 
               <div className="mt-8 flex gap-4">
-                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-facebook" title="Facebook — proximamente">
+                <a href="https://www.facebook.com/officiamedicalcoworking" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-facebook" aria-label="Facebook de Officia">
                   <Facebook size={20} />
-                </span>
-                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-twitter" title="Twitter/X — proximamente">
+                </a>
+                <a href="https://www.x.com/officiacoworking" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-twitter" aria-label="X (Twitter) de Officia">
                   <Twitter size={20} />
-                </span>
-                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-instagram" title="Instagram — proximamente">
+                </a>
+                <a href="https://www.instagram.com/officiamedicalcoworking" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-instagram" aria-label="Instagram de Officia">
                   <Instagram size={20} />
-                </span>
+                </a>
               </div>
             </div>
           </motion.div>

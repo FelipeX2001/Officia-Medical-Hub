@@ -34,15 +34,15 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-end">
             <h4 className="font-bold text-lg mb-6">Siguenos</h4>
             <div className="flex gap-4">
-              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Facebook — proximamente">
+              <a href="https://www.facebook.com/officiamedicalcoworking" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors" aria-label="Facebook de Officia">
                 <Facebook size={18} />
-              </span>
-              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Twitter/X — proximamente">
+              </a>
+              <a href="https://www.x.com/officiacoworking" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors" aria-label="X (Twitter) de Officia">
                 <Twitter size={18} />
-              </span>
-              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Instagram — proximamente">
+              </a>
+              <a href="https://www.instagram.com/officiamedicalcoworking" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors" aria-label="Instagram de Officia">
                 <Instagram size={18} />
-              </span>
+              </a>
             </div>
           </div>
         </div>
