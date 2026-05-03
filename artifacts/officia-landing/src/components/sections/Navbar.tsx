@@ -34,7 +34,7 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          <a href="#" className="flex-shrink-0">
+          <a href="/" className="flex-shrink-0">
             <img
               src="https://i.postimg.cc/MKFFgLrm/Logo-Officia-jpg.png"
               alt="Officia Medical Coworking"

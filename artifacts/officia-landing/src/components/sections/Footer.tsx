@@ -34,15 +34,15 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-end">
             <h4 className="font-bold text-lg mb-6">Siguenos</h4>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors">
+              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Facebook — proximamente">
                 <Facebook size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors">
+              </span>
+              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Twitter/X — proximamente">
                 <Twitter size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-accent hover:text-white transition-colors">
+              </span>
+              <span className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white cursor-default" title="Instagram — proximamente">
                 <Instagram size={18} />
-              </a>
+              </span>
             </div>
           </div>
         </div>

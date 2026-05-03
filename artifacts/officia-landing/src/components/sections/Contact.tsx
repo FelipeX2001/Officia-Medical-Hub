@@ -55,15 +55,15 @@ export default function Contact() {
               </div>
 
               <div className="mt-8 flex gap-4">
-                <a href="#" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-facebook">
+                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-facebook" title="Facebook — proximamente">
                   <Facebook size={20} />
-                </a>
-                <a href="#" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-twitter">
+                </span>
+                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-twitter" title="Twitter/X — proximamente">
                   <Twitter size={20} />
-                </a>
-                <a href="#" className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" data-testid="link-instagram">
+                </span>
+                <span className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary cursor-default" data-testid="link-instagram" title="Instagram — proximamente">
                   <Instagram size={20} />
-                </a>
+                </span>
               </div>
             </div>
           </motion.div>

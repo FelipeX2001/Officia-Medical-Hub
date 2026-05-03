@@ -8,7 +8,10 @@ import {
   Users, 
   Car, 
   Camera, 
-  Sofa 
+  Sofa,
+  Bath,
+  Laptop,
+  Sun
 } from "lucide-react";
 
 export default function CommonAreas() {
@@ -16,19 +19,22 @@ export default function CommonAreas() {
     { title: "Area de recepcion", icon: <Armchair className="w-8 h-8 text-accent" /> },
     { title: "Sala de espera amplia y moderna", icon: <Sofa className="w-8 h-8 text-accent" /> },
     { title: "Stand para venta de productos", icon: <ShoppingBag className="w-8 h-8 text-accent" /> },
-    { title: "Area de cafeteria", description: "(microondas frigobar)", icon: <Coffee className="w-8 h-8 text-accent" /> },
+    { title: "Area de cafeteria", description: "(microondas, frigobar)", icon: <Coffee className="w-8 h-8 text-accent" /> },
     { title: "Area de esterilizacion", description: "(autoclave 23L, lavadora ultrasonica)", icon: <SprayCan className="w-8 h-8 text-accent" /> },
     { title: "Area de lockers", icon: <Lock className="w-8 h-8 text-accent" /> },
     { title: "Sala de reuniones y capacitaciones", icon: <Users className="w-8 h-8 text-accent" /> },
     { title: "Estacionamiento para doctores", icon: <Car className="w-8 h-8 text-accent" /> },
-    { title: "Espacios instagrameables", icon: <Camera className="w-8 h-8 text-accent" /> }
+    { title: "Espacios instagrameables", icon: <Camera className="w-8 h-8 text-accent" /> },
+    { title: "SS.HH. y vestuarios", icon: <Bath className="w-8 h-8 text-accent" /> },
+    { title: "Area de cowork y estudio", icon: <Laptop className="w-8 h-8 text-accent" /> },
+    { title: "Lounge y terraza exterior", icon: <Sun className="w-8 h-8 text-accent" /> }
   ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
     show: {
       opacity: 1,
-      transition: { staggerChildren: 0.1 }
+      transition: { staggerChildren: 0.08 }
     }
   };
 
@@ -50,6 +56,9 @@ export default function CommonAreas() {
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
             Areas Comunes
           </h2>
+          <p className="text-white/70 text-lg">
+            Doce espacios disenados para que trabajes comodo, productivo y siempre bien acompanado.
+          </p>
         </motion.div>
 
         <motion.div 
@@ -68,7 +77,7 @@ export default function CommonAreas() {
               <div className="bg-white/5 p-4 rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
                 {area.icon}
               </div>
-              <h4 className="font-semibold text-white/90 px-2">{area.title}</h4>
+              <h4 className="font-semibold text-white/90 px-2 text-sm md:text-base">{area.title}</h4>
               {area.description && (
                 <p className="text-xs text-white/50 mt-2">{area.description}</p>
               )}
