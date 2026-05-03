@@ -57,6 +57,16 @@ export default function Navbar() {
                 </a>
               ))}
             </div>
+            {/* TODO: Update URL to the real Officia app URL when available */}
+            <a
+              href="https://app.officia.pe"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="btn-login-nav"
+              className="text-sm font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-5 py-2.5"
+            >
+              Iniciar sesión
+            </a>
             <Button
               className="bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg px-6 py-5 h-auto"
               data-testid="btn-agenda-nav"
@@ -89,6 +99,16 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
+          {/* TODO: Update URL to the real Officia app URL when available */}
+          <a
+            href="https://app.officia.pe"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="btn-login-nav-mobile"
+            className="w-full text-center text-base font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-5 py-3"
+          >
+            Iniciar sesión
+          </a>
           <Button
             className="w-full bg-primary text-white rounded-xl font-medium shadow-lg py-6 h-auto mt-4"
             data-testid="btn-agenda-nav-mobile"
