@@ -167,13 +167,36 @@
   display: none;
 }
 
+.desktop-header-links,
+.desktop-header-actions {
+  display: none;
+}
+
 .mobile-header-toggle {
   display: inline-flex;
 }
 
-@media (min-width: 900px) {
-  .desktop-header-nav {
+@media (min-width: 960px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  .desktop-header-links {
     display: flex;
+    grid-column: 2;
+    justify-self: center;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .desktop-header-actions {
+    display: flex;
+    grid-column: 3;
+    justify-self: end;
+    align-items: center;
+    gap: 0.5rem;
   }
 
   .mobile-header-toggle {

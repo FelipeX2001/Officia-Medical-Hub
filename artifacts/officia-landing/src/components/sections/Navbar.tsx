@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [moreMenuOpen, setMoreMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -22,7 +23,7 @@ export default function Navbar() {
       if (event.key === "Escape") setMobileMenuOpen(false);
     };
     const closeOnDesktopResize = () => {
-      if (window.innerWidth >= 900) setMobileMenuOpen(false);
+      if (window.innerWidth >= 960) setMobileMenuOpen(false);
     };
 
     const previousOverflow = document.body.style.overflow;
@@ -46,6 +47,12 @@ export default function Navbar() {
     { name: "Servicios", href: "#servicios" },
     { name: "Contacto", href: "#contacto" },
   ];
+  const desktopLinks = links.filter(
+    (link) => !["#identidad", "#ia", "#servicios"].includes(link.href),
+  );
+  const additionalLinks = links.filter(
+    (link) => ["#identidad", "#ia", "#servicios"].includes(link.href),
+  );
 
   return (
     <nav
@@ -55,8 +62,8 @@ export default function Navbar() {
           : "bg-transparent py-5"
       }`}
     >
-      <div className="container mx-auto px-3 md:px-4 xl:px-6">
-        <div className="flex items-center justify-between">
+      <div className="mx-auto w-full max-w-[1440px] px-4 xl:px-8">
+        <div className="header-inner flex items-center justify-between">
           <a href="/" className="flex-shrink-0">
             <img
               src="https://i.postimg.cc/MKFFgLrm/Logo-Officia-jpg.png"
@@ -67,31 +74,60 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Nav */}
-          <div className="desktop-header-nav items-center gap-2 xl:gap-3">
-            <div className="flex items-center gap-2 xl:gap-3 2xl:gap-4">
-              {links.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  className="whitespace-nowrap text-[11px] xl:text-xs 2xl:text-sm font-medium text-primary hover:text-accent transition-colors"
-                  data-testid={`nav-link-${link.name.toLowerCase().replace(/ /g, "-")}`}
-                >
-                  {link.name}
-                </a>
-              ))}
-            </div>
+          <div className="desktop-header-links">
+            {desktopLinks.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                className="whitespace-nowrap text-xs 2xl:text-sm font-medium text-primary transition-colors hover:text-accent hover:underline decoration-accent decoration-2 underline-offset-8"
+                data-testid={`nav-link-${link.name.toLowerCase().replace(/ /g, "-")}`}
+              >
+                {link.name}
+              </a>
+            ))}
+            <details
+              className="desktop-more-menu relative"
+              open={moreMenuOpen}
+              onToggle={(event) => setMoreMenuOpen(event.currentTarget.open)}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") setMoreMenuOpen(false);
+              }}
+            >
+              <summary className="flex cursor-pointer list-none items-center gap-1 whitespace-nowrap text-xs font-medium text-primary transition-colors hover:text-accent hover:underline decoration-accent decoration-2 underline-offset-8 [&::-webkit-details-marker]:hidden">
+                Más
+                <ChevronDown size={14} className="transition-transform" />
+              </summary>
+              {moreMenuOpen && (
+                <div className="absolute left-1/2 top-full z-[70] mt-4 flex min-w-44 -translate-x-1/2 flex-col rounded-xl border border-primary/10 bg-white p-2 shadow-xl">
+                  {additionalLinks.map((link) => (
+                    <a
+                      key={link.name}
+                      href={link.href}
+                      className="whitespace-nowrap rounded-lg px-4 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-primary/5 hover:text-accent hover:underline decoration-accent underline-offset-4"
+                      data-testid={`nav-link-${link.name.toLowerCase().replace(/ /g, "-")}`}
+                      onClick={() => setMoreMenuOpen(false)}
+                    >
+                      {link.name}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </details>
+          </div>
+
+          <div className="desktop-header-actions">
             {/* TODO: Update URL to the real Officia app URL when available */}
             <a
               href="https://app.officia.pe"
               target="_blank"
               rel="noopener noreferrer"
               data-testid="btn-login-nav"
-              className="whitespace-nowrap text-[11px] xl:text-xs font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-2.5 xl:px-3 py-2"
+              className="whitespace-nowrap text-xs font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-3 py-2"
             >
               Iniciar sesión
             </a>
             <Button
-              className="whitespace-nowrap bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg px-3 xl:px-4 py-3 h-auto text-[11px] xl:text-xs"
+              className="whitespace-nowrap bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg px-3 py-3 h-auto text-xs"
               data-testid="btn-agenda-nav"
             >
               Agenda una visita
