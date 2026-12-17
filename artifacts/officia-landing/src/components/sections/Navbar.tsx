@@ -1,12 +1,11 @@
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [moreMenuOpen, setMoreMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -39,20 +38,12 @@ export default function Navbar() {
   }, [mobileMenuOpen]);
 
   const links = [
-    { name: "Identidad", href: "#identidad" },
     { name: "Por qué Officia", href: "#por-que-officia" },
     { name: "Plataforma", href: "#plataforma" },
-    { name: "IA", href: "#ia" },
     { name: "Consultorios", href: "#consultorios" },
     { name: "Servicios", href: "#servicios" },
     { name: "Contacto", href: "#contacto" },
   ];
-  const desktopLinks = links.filter(
-    (link) => !["#identidad", "#ia", "#servicios"].includes(link.href),
-  );
-  const additionalLinks = links.filter(
-    (link) => ["#identidad", "#ia", "#servicios"].includes(link.href),
-  );
 
   return (
     <nav
@@ -75,7 +66,7 @@ export default function Navbar() {
 
           {/* Desktop Nav */}
           <div className="desktop-header-links">
-            {desktopLinks.map((link) => (
+            {links.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
@@ -85,34 +76,6 @@ export default function Navbar() {
                 {link.name}
               </a>
             ))}
-            <details
-              className="desktop-more-menu relative"
-              open={moreMenuOpen}
-              onToggle={(event) => setMoreMenuOpen(event.currentTarget.open)}
-              onKeyDown={(event) => {
-                if (event.key === "Escape") setMoreMenuOpen(false);
-              }}
-            >
-              <summary className="flex cursor-pointer list-none items-center gap-1 whitespace-nowrap text-xs font-medium text-primary transition-colors hover:text-accent hover:underline decoration-accent decoration-2 underline-offset-8 [&::-webkit-details-marker]:hidden">
-                Más
-                <ChevronDown size={14} className="transition-transform" />
-              </summary>
-              {moreMenuOpen && (
-                <div className="absolute left-1/2 top-full z-[70] mt-4 flex min-w-44 -translate-x-1/2 flex-col rounded-xl border border-primary/10 bg-white p-2 shadow-xl">
-                  {additionalLinks.map((link) => (
-                    <a
-                      key={link.name}
-                      href={link.href}
-                      className="whitespace-nowrap rounded-lg px-4 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-primary/5 hover:text-accent hover:underline decoration-accent underline-offset-4"
-                      data-testid={`nav-link-${link.name.toLowerCase().replace(/ /g, "-")}`}
-                      onClick={() => setMoreMenuOpen(false)}
-                    >
-                      {link.name}
-                    </a>
-                  ))}
-                </div>
-              )}
-            </details>
           </div>
 
           <div className="desktop-header-actions">
