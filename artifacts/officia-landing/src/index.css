@@ -162,3 +162,25 @@
   border-radius: 1rem;
   box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
+
+.desktop-header-nav {
+  display: none;
+}
+
+.mobile-header-toggle {
+  display: inline-flex;
+}
+
+@media (min-width: 900px) {
+  .desktop-header-nav {
+    display: flex;
+  }
+
+  .mobile-header-toggle {
+    display: none;
+  }
+
+  .mobile-navigation-overlay {
+    display: none;
+  }
+}
