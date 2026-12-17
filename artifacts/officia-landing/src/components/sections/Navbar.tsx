@@ -44,13 +44,13 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center space-x-8">
-            <div className="flex space-x-6">
+          <div className="hidden xl:flex items-center gap-5">
+            <div className="flex items-center gap-4 2xl:gap-6">
               {links.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-sm font-medium text-primary hover:text-accent transition-colors"
+                  className="whitespace-nowrap text-sm font-medium text-primary hover:text-accent transition-colors"
                   data-testid={`nav-link-${link.name.toLowerCase().replace(/ /g, "-")}`}
                 >
                   {link.name}
@@ -63,12 +63,12 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               data-testid="btn-login-nav"
-              className="text-sm font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-5 py-2.5"
+              className="whitespace-nowrap text-sm font-semibold text-primary border border-primary/40 hover:border-primary hover:bg-primary/5 transition-all duration-200 rounded-xl px-4 py-2.5"
             >
               Iniciar sesión
             </a>
             <Button
-              className="bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg px-6 py-5 h-auto"
+              className="whitespace-nowrap bg-primary text-white hover:bg-primary/90 rounded-xl font-medium shadow-lg px-5 py-4 h-auto"
               data-testid="btn-agenda-nav"
             >
               Agenda una visita
@@ -77,8 +77,11 @@ export default function Navbar() {
 
           {/* Mobile Menu Toggle */}
           <button
-            className="md:hidden text-primary p-2"
+            className="xl:hidden text-primary p-2"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -87,7 +90,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-border/50 px-4 py-6 flex flex-col space-y-4">
+        <div id="mobile-navigation" className="xl:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-border/50 px-4 py-6 flex flex-col space-y-4 max-h-[calc(100dvh-5rem)] overflow-y-auto">
           {links.map((link) => (
             <a
               key={link.name}

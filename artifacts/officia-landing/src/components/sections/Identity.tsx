@@ -17,7 +17,7 @@ export default function Identity() {
               <span className="absolute -bottom-2 left-0 w-12 h-1 bg-accent rounded-full"></span>
             </h2>
             <p className="text-primary/80 leading-relaxed text-lg">
-              Primer coworking del norte del pais con espacios medicos y odontologicos. Aqui encontraras varios espacios de trabajo en un solo lugar, atencion de profesionales de la salud, networking, sala de capacitaciones o reuniones, cursos y entrenamientos — todo integrado a una plataforma digital propia que orquesta agendas, pacientes y expedientes.
+              Primer coworking del norte del país con espacios médicos y odontológicos. Aquí encontrarás varios espacios de trabajo en un solo lugar, atención de profesionales de la salud, networking, salas de capacitación y reuniones, cursos y entrenamientos; todo integrado en una plataforma digital propia que organiza agendas, pacientes y expedientes.
             </p>
           </motion.div>
 
@@ -33,7 +33,7 @@ export default function Identity() {
               <span className="absolute -bottom-2 left-0 w-12 h-1 bg-accent rounded-full"></span>
             </h2>
             <p className="text-primary/80 leading-relaxed text-lg">
-              Consultorios independientes con infraestructura moderna y segura disenados para el crecimiento profesional. Ofrecemos espacios hechos a medida para doctores, con entornos funcionales y acogedores, donde se prioriza la excelencia diaria sin preocuparse por aspectos administrativos ni tecnologicos.
+              Consultorios independientes con infraestructura moderna y segura, diseñados para el crecimiento profesional. Ofrecemos espacios hechos a medida para profesionales de la salud, con entornos funcionales y acogedores donde se prioriza la excelencia diaria, sin preocupaciones administrativas ni tecnológicas.
             </p>
           </motion.div>
         </div>

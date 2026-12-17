@@ -17,7 +17,7 @@ export default function Contact() {
           className="text-center max-w-4xl mx-auto mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6">
-            Localizacion y Contactos
+            Localización y contacto
           </h2>
         </motion.div>
 
@@ -32,13 +32,13 @@ export default function Contact() {
           >
             <div className="glass-panel p-8">
               <h3 className="text-2xl font-bold text-primary mb-4 flex items-center gap-3">
-                <MapPin className="text-accent" /> Ubicacion
+                <MapPin className="text-accent" /> Ubicación
               </h3>
               <p className="text-primary font-medium mb-4">
                 Calle Los Rosales I-21 — Urb. Miraflores, Los Rosales Mz H1 SUB LOTE
               </p>
               <p className="text-primary/70 leading-relaxed">
-                Ubicados estrategicamente en Calle Los Rosales I-21 — Urb. Miraflores, Officia Medical Coworking ofrece comodidad y accesibilidad. A pocos minutos de avenidas principales con facil acceso a transporte publico, cerca a hospitales y laboratorios medicos.
+                Ubicado estratégicamente en Calle Los Rosales I-21 — Urb. Miraflores, Officia Medical Coworking ofrece comodidad y accesibilidad. Está a pocos minutos de avenidas principales, con fácil acceso al transporte público y cerca de hospitales y laboratorios médicos.
               </p>
             </div>
 
@@ -91,7 +91,7 @@ export default function Contact() {
             </div>
 
             <div className="glass-panel p-8">
-              <h3 className="text-2xl font-bold text-primary mb-6">Envianos un mensaje</h3>
+                <h3 className="text-2xl font-bold text-primary mb-6">Envíanos un mensaje</h3>
               {submitted ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.95 }}
@@ -124,14 +124,14 @@ export default function Contact() {
                   <div>
                     <input 
                       type="text" 
-                      placeholder="Email o Telefono" 
+                      placeholder="Correo electrónico o teléfono"
                       className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent"
                       data-testid="input-contact"
                     />
                   </div>
                   <div>
                     <textarea 
-                      placeholder="En que podemos ayudarte?" 
+                      placeholder="¿En qué podemos ayudarte?"
                       rows={4}
                       className="w-full bg-white/60 border border-primary/20 rounded-xl px-4 py-3 text-primary placeholder:text-primary/40 focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent resize-none"
                       data-testid="input-message"

@@ -5,7 +5,7 @@ export default function Security() {
   const points = [
     {
       title: "Vigilancia 24/7",
-      description: "Sistema de seguridad con camaras y vigilancia.",
+      description: "Sistema de seguridad con cámaras y vigilancia.",
       icon: <Camera className="w-8 h-8 text-accent" />
     },
     {
@@ -15,17 +15,17 @@ export default function Security() {
     },
     {
       title: "Salud cercana",
-      description: "Establecimientos de salud cercanos como EsSalud y clinicas privadas.",
+      description: "Establecimientos de salud cercanos, como EsSalud y clínicas privadas.",
       icon: <Hospital className="w-8 h-8 text-accent" />
     },
     {
-      title: "Gastronomia",
-      description: "Amplia oferta de cafeterias y restaurantes cercanos.",
+      title: "Gastronomía",
+      description: "Amplia oferta de cafeterías y restaurantes cercanos.",
       icon: <Coffee className="w-8 h-8 text-accent" />
     },
     {
-      title: "Ecosistema medico",
-      description: "Farmacias y principales centros de diagnostico cerca.",
+      title: "Ecosistema médico",
+      description: "Farmacias y principales centros de diagnóstico en la zona.",
       icon: <Activity className="w-8 h-8 text-accent" />
     }
   ];
@@ -46,7 +46,7 @@ export default function Security() {
             </h2>
             <div className="w-20 h-2 bg-accent rounded-full mb-6"></div>
             <p className="text-white/70 text-lg leading-relaxed">
-              Tu tranquilidad y la de tus pacientes es nuestra prioridad. Officia esta ubicado en una zona estrategica y segura, disenada para ofrecer la mejor experiencia.
+              Tu tranquilidad y la de tus pacientes es nuestra prioridad. Officia está ubicado en una zona estratégica y segura, diseñada para ofrecer la mejor experiencia.
             </p>
           </motion.div>
 

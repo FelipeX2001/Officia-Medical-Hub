@@ -15,32 +15,32 @@ export default function SoftwareFeatures() {
   const features = [
     {
       title: "Agenda y reservas",
-      description: "Vistas mensual, semanal y diaria. Deteccion de conflictos en tiempo real. Click-to-create. Reservas de espacios independientes a las citas clinicas.",
+      description: "Vistas mensual, semanal y diaria. Detección de conflictos en tiempo real. Creación de citas con un clic. Reservas de espacios independientes de las citas clínicas.",
       icon: <CalendarDays className="w-6 h-6 text-primary" />
     },
     {
-      title: "Dashboard y metricas",
-      description: "KPIs operativos: citas del dia, ocupacion de espacios, pacientes nuevos. Vista de metricas con graficos para analisis de la clinica.",
+      title: "Panel y métricas",
+      description: "Indicadores operativos: citas del día, ocupación de espacios y pacientes nuevos. Gráficos para analizar la actividad de la clínica.",
       icon: <BarChart3 className="w-6 h-6 text-primary" />
     },
     {
-      title: "Pacientes y expediente clinico",
-      description: "Ficha completa con documento, edad, grupo sanguineo, alergias, contactos. Anamnesis y notas clinicas versionadas.",
+      title: "Pacientes y expediente clínico",
+      description: "Ficha completa con documento, edad, grupo sanguíneo, alergias y contactos. Anamnesis y notas clínicas versionadas.",
       icon: <FileBox className="w-6 h-6 text-primary" />
     },
     {
       title: "Odontograma digital",
-      description: "Editor SVG con notacion FDI (adulto y nino). Diagnosticos por superficie o pieza completa. Modo dictado integrado.",
+      description: "Editor SVG con notación FDI para adultos y niños. Diagnósticos por superficie o pieza completa. Modo de dictado integrado.",
       icon: <Stethoscope className="w-6 h-6 text-primary" />
     },
     {
-      title: "Dictado clinico con IA",
-      description: "Historia clinica y odontograma por voz, estructurados automaticamente.",
+      title: "Dictado clínico con IA",
+      description: "Historia clínica y odontograma por voz, estructurados automáticamente.",
       icon: <Mic className="w-6 h-6 text-primary" />
     },
     {
       title: "Espacios y convenios",
-      description: "Gestion de consultorios y salas. Portales para laboratorios y aseguradoras.",
+      description: "Gestión de consultorios y salas. Portales para laboratorios y aseguradoras.",
       icon: <Building2 className="w-6 h-6 text-primary" />
     },
     {
@@ -49,13 +49,13 @@ export default function SoftwareFeatures() {
       icon: <BellRing className="w-6 h-6 text-primary" />
     },
     {
-      title: "API publica con API Keys",
-      description: "Endpoints REST versionados para integrar bots de WhatsApp, automatizaciones y asistentes virtuales. Documentacion interactiva incluida.",
+      title: "API pública con claves de acceso",
+      description: "Endpoints REST versionados para integrar bots de WhatsApp, automatizaciones y asistentes virtuales. Incluye documentación interactiva.",
       icon: <Code2 className="w-6 h-6 text-primary" />
     },
     {
       title: "Seguridad de extremo a extremo",
-      description: "Sesiones server-side, contrasenas bcrypt, cambio forzado en primer login, scoping por workspace, hash de API keys, validacion en cada endpoint.",
+      description: "Sesiones en el servidor, contraseñas con bcrypt, cambio obligatorio en el primer inicio de sesión, aislamiento por espacio de trabajo, claves de API cifradas y validación en cada endpoint.",
       icon: <LockKeyhole className="w-6 h-6 text-primary" />
     }
   ];
@@ -84,7 +84,7 @@ export default function SoftwareFeatures() {
           className="text-center max-w-4xl mx-auto mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6">
-            Todo lo que tu clinica necesita, en un solo software
+            Todo lo que tu clínica necesita, en un solo software
           </h2>
         </motion.div>
 

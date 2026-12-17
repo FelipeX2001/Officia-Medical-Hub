@@ -4,8 +4,8 @@ import { Shield, Calendar, Palette, Mic, Stethoscope, Key, Layers, TestTube, Use
 export default function Platform() {
   const features = [
     {
-      title: "Disenada para coworking medico",
-      description: "A diferencia de un EMR generico, esta pensada para que multiples doctores compartan recursos sin ver pacientes ajenos.",
+      title: "Diseñada para coworking médico",
+      description: "A diferencia de un EMR genérico, está pensada para que varios profesionales compartan recursos sin acceder a los pacientes de otros.",
       icon: <Layers className="w-6 h-6 text-accent" />
     },
     {
@@ -19,33 +19,33 @@ export default function Platform() {
       icon: <Palette className="w-6 h-6 text-accent" />
     },
     {
-      title: "Dictado clinico por voz con IA",
+      title: "Dictado clínico por voz con IA",
       description: "Dicta la consulta y el odontograma. La IA transcribe, estructura y organiza. Sin teclado.",
       icon: <Mic className="w-6 h-6 text-accent" />
     },
     {
       title: "Odontograma digital SVG",
-      description: "Editor visual por superficie (FDI 11-48 adulto, 51-85 nino) con diagnosticos por cara o pieza completa.",
+      description: "Editor visual por superficie (FDI 11-48 para adultos y 51-85 para niños), con diagnósticos por cara o pieza completa.",
       icon: <Stethoscope className="w-6 h-6 text-accent" />
     },
     {
-      title: "API publica con tu propia API key",
+      title: "API pública con tu propia clave",
       description: "Automatiza con bots de WhatsApp o integraciones sin exponer datos de otros doctores.",
       icon: <Key className="w-6 h-6 text-accent" />
     },
     {
       title: "Aislamiento por workspace",
-      description: "Cada doctor solo ve a sus pacientes y citas. El admin orquesta toda la clinica.",
+      description: "Cada profesional solo ve a sus pacientes y citas. El administrador coordina toda la clínica.",
       icon: <Shield className="w-6 h-6 text-accent" />
     },
     {
       title: "Portal para laboratorios y convenios",
-      description: "Reciben solicitudes de examenes y suben resultados sin acceso al expediente completo.",
+      description: "Reciben solicitudes de exámenes y suben resultados sin acceder al expediente completo.",
       icon: <TestTube className="w-6 h-6 text-accent" />
     },
     {
       title: "Portal del paciente",
-      description: "Tus pacientes acceden a su expediente, citas, recetas y examenes desde su propia cuenta.",
+      description: "Tus pacientes acceden a su expediente, citas, recetas y exámenes desde su propia cuenta.",
       icon: <UserCircle className="w-6 h-6 text-accent" />
     }
   ];
@@ -77,10 +77,10 @@ export default function Platform() {
             No solo te damos un consultorio.
           </h2>
           <h3 className="text-2xl md:text-3xl text-accent font-medium mb-8">
-            Te damos un sistema operativo para tu clinica.
+            Te damos un sistema operativo para tu clínica.
           </h3>
           <p className="text-lg md:text-xl text-white/70 leading-relaxed max-w-3xl mx-auto">
-            Officia Medical Coworking es el unico espacio que incluye su propia plataforma de gestion clinica disenada especificamente para coworkings medicos. Mientras otros coworkings te dan paredes y un escritorio, nosotros te damos un ecosistema digital completo para que tu, tus pacientes, tu equipo y tus aliados trabajen en sincronia.
+            Officia Medical Coworking es el único espacio que incluye una plataforma propia de gestión clínica, diseñada específicamente para coworkings médicos. Mientras otros coworkings te ofrecen paredes y un escritorio, nosotros te damos un ecosistema digital completo para que tú, tus pacientes, tu equipo y tus aliados trabajen en sincronía.
           </p>
         </motion.div>
 

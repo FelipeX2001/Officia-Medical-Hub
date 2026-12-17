@@ -5,27 +5,27 @@ export default function Portals() {
   const portals = [
     {
       title: "Administrador",
-      description: "Gestiona staff, doctores, espacios, convenios, metricas y todas las API keys.",
+      description: "Gestiona al personal, los profesionales, los espacios, los convenios, las métricas y todas las claves de API.",
       icon: <ShieldCheck className="w-10 h-10 text-accent" />
     },
     {
       title: "Doctor / Staff",
-      description: "Ve solo sus pacientes y citas. Edita su agenda, expedientes y API keys.",
+      description: "Ve únicamente a sus pacientes y citas. Edita su agenda, expedientes y claves de API.",
       icon: <UserCog className="w-10 h-10 text-accent" />
     },
     {
-      title: "Odontologo",
+      title: "Odontólogo",
       description: "Acceso de doctor + editor de odontograma con dictado por voz.",
       icon: <Stethoscope className="w-10 h-10 text-accent" />
     },
     {
       title: "Paciente",
-      description: "Ve su expediente, citas, examenes y medicamentos.",
+      description: "Ve su expediente, citas, exámenes y medicamentos.",
       icon: <User className="w-10 h-10 text-accent" />
     },
     {
       title: "Convenio / Laboratorio",
-      description: "Recibe solicitudes de examenes y sube resultados en PDF.",
+      description: "Recibe solicitudes de exámenes y sube resultados en PDF.",
       icon: <FlaskConical className="w-10 h-10 text-accent" />
     }
   ];
@@ -95,7 +95,7 @@ export default function Portals() {
             <Lock size={24} />
           </div>
           <p className="text-emerald-100/90 text-center sm:text-left">
-            <strong className="text-emerald-400">Seguridad desde el dia uno:</strong> Los nuevos usuarios entran con contrasena temporal de un solo uso y deben cambiarla en su primer login.
+            <strong className="text-emerald-400">Seguridad desde el día uno:</strong> Los nuevos usuarios ingresan con una contraseña temporal de un solo uso y deben cambiarla al iniciar sesión por primera vez.
           </p>
         </motion.div>
       </div>

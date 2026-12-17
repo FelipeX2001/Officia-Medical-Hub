@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 
 export default function Sponsors() {
   const sponsors = [
-    { name: "VITIS", description: "Proveedor de insumos medicos de calidad." },
-    { name: "COLGATE", description: "Lider en cuidado bucal, promoviendo sonrisas saludables." },
-    { name: "RX COSMEDENT", description: "Expertos en soluciones odontologicas modernas (Centro de Diagnostico Maxilofacial)." },
-    { name: "RESOCENTRO", description: "Especialistas en imagenes y diagnosticos medicos de precision (Centro Avanzado de Resonancia)." },
-    { name: "ROE LABORATORIO CLINICO", description: "Laboratorio confiable con analisis clinicos de excelencia." }
+    { name: "VITIS", description: "Proveedor de insumos médicos de calidad." },
+    { name: "COLGATE", description: "Líder en cuidado bucal y promoción de sonrisas saludables." },
+    { name: "RX COSMEDENT", description: "Especialistas en soluciones odontológicas modernas (Centro de Diagnóstico Maxilofacial)." },
+    { name: "RESOCENTRO", description: "Especialistas en imágenes y diagnósticos médicos de precisión (Centro Avanzado de Resonancia)." },
+    { name: "ROE LABORATORIO CLÍNICO", description: "Laboratorio confiable con análisis clínicos de excelencia." }
   ];
 
   const containerVariants = {
@@ -33,10 +33,10 @@ export default function Sponsors() {
           className="text-center max-w-4xl mx-auto mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6">
-            Sponsors
+            Aliados
           </h2>
           <p className="text-lg text-primary/70 leading-relaxed">
-            Gracias al respaldo de nuestros aliados estrategicos, hacemos realidad este innovador modelo de coworking.
+            Gracias al respaldo de nuestros aliados estratégicos, hacemos realidad este innovador modelo de coworking.
           </p>
         </motion.div>
 
@@ -67,7 +67,7 @@ export default function Sponsors() {
           className="text-center max-w-3xl mx-auto"
         >
           <p className="text-xl font-medium text-primary leading-relaxed italic">
-            "Con su apoyo, garantizamos un entorno de vanguardia que beneficia tanto a los profesionales como a sus pacientes. Bienvenidos a Officia, donde la salud y la innovacion se encuentran."
+            "Con su apoyo, garantizamos un entorno de vanguardia que beneficia tanto a los profesionales como a sus pacientes. Bienvenidos a Officia, donde la salud y la innovación se encuentran."
           </p>
         </motion.div>
       </div>

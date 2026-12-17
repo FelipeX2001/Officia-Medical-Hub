@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
-          alt="Modern Medical Coworking Reception"
+          alt="Recepción moderna de Officia Medical Coworking"
           className="w-full h-full object-cover object-center opacity-20"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/50" />
@@ -23,7 +23,7 @@ export default function Hero() {
             viewport={{ once: true }}
           >
             <div className="inline-block bg-primary/10 text-primary px-4 py-1.5 rounded-full text-xs font-semibold mb-6 border border-primary/20 shadow-sm backdrop-blur-sm">
-              El primer coworking medico del norte del pais con plataforma de gestion clinica y dictado por IA incluidos.
+              El primer coworking médico del norte del país con plataforma de gestión clínica y dictado por IA incluidos.
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold text-primary leading-tight mb-2">
@@ -34,7 +34,7 @@ export default function Hero() {
             </h2>
             
             <p className="text-lg md:text-xl text-primary/80 mb-10 max-w-2xl leading-relaxed font-medium">
-              Consultorios medicos y odontologicos totalmente equipados, operados con tecnologia propia: agenda inteligente, expediente clinico digital, odontograma SVG y dictado por voz con IA.
+              Consultorios médicos y odontológicos totalmente equipados, operados con tecnología propia: agenda inteligente, expediente clínico digital, odontograma SVG y dictado por voz con IA.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">

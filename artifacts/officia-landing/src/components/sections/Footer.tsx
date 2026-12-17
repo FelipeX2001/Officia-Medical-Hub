@@ -13,7 +13,7 @@ export default function Footer() {
               className="w-48 mix-blend-multiply brightness-0 invert mb-6"
             />
             <p className="text-white/60 max-w-sm">
-              Tu consultorio, sin la carga administrativa. Tu software clinico, sin licencias adicionales.
+              Tu consultorio, sin la carga administrativa. Tu software clínico, sin licencias adicionales.
             </p>
           </div>
           

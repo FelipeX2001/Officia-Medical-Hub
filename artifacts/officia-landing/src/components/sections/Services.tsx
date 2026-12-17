@@ -16,18 +16,18 @@ import {
 
 export default function Services() {
   const services = [
-    { title: "Recepcion y Office Manager", icon: <UserPlus className="w-6 h-6" /> },
-    { title: "Internet Fibra Optica", icon: <Wifi className="w-6 h-6" /> },
+    { title: "Recepción y Office Manager", icon: <UserPlus className="w-6 h-6" /> },
+    { title: "Internet de fibra óptica", icon: <Wifi className="w-6 h-6" /> },
     { title: "Mantenimiento", icon: <Wrench className="w-6 h-6" /> },
     { title: "Limpieza", icon: <Sparkles className="w-6 h-6" /> },
-    { title: "Cafeteria", icon: <Coffee className="w-6 h-6" /> },
+    { title: "Cafetería", icon: <Coffee className="w-6 h-6" /> },
     { title: "Impresiones", icon: <Printer className="w-6 h-6" /> },
     { title: "Salas de reuniones", icon: <Users className="w-6 h-6" /> },
-    { title: "Areas comunes", icon: <Sofa className="w-6 h-6" /> },
+    { title: "Áreas comunes", icon: <Sofa className="w-6 h-6" /> },
     { title: "Soporte IT", icon: <Laptop className="w-6 h-6" /> },
     { title: "Seguridad", icon: <ShieldCheck className="w-6 h-6" /> },
     { title: "Plataforma Officia", icon: <AppWindow className="w-6 h-6" />, highlight: true },
-    { title: "Dictado clinico por IA", icon: <Mic className="w-6 h-6" />, highlight: true }
+    { title: "Dictado clínico por IA", icon: <Mic className="w-6 h-6" />, highlight: true }
   ];
 
   const containerVariants = {
@@ -57,7 +57,7 @@ export default function Services() {
             Servicios
           </h2>
           <p className="text-lg text-primary/70 leading-relaxed">
-            Te ofrecemos un espacio completo con recepcion y office manager, internet fibra optica, mantenimiento y limpieza constante. Ademas, cuentas con cafeteria, impresiones, salas de reuniones, areas comunes ideales para relajarte o socializar, soporte IT para resolver problemas tecnicos, seguridad garantizada y nuestra plataforma digital Officia incluida. Todo disenado para que trabajes comodamente y sin preocupaciones.
+            Te ofrecemos un espacio completo con recepción y Office Manager, internet de fibra óptica, mantenimiento y limpieza constante. Además, cuentas con cafetería, impresiones, salas de reuniones, áreas comunes para relajarte o socializar, soporte de TI para resolver problemas técnicos, seguridad garantizada y nuestra plataforma digital Officia. Todo está diseñado para que trabajes cómodamente y sin preocupaciones.
           </p>
         </motion.div>
 

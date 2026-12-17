@@ -54,14 +54,23 @@ export default function OfficeCarousel({ slides }: OfficeCarouselProps) {
                 ${getSlideClass(index)}`}
               style={{ height: "clamp(260px, 38vw, 480px)" }}
             >
+              <div className="absolute inset-0 z-0 flex items-center justify-center bg-[#F4F1EA] px-6 text-center text-primary/70">
+                <div>
+                  <p className="font-semibold">{slide.label}</p>
+                  <p className="mt-1 text-sm">Fotografía no disponible</p>
+                </div>
+              </div>
               <img
                 src={slide.url}
                 alt={slide.label}
-                className="w-full h-full object-cover"
+                className="relative z-10 w-full h-full object-cover"
                 loading={index === 0 ? "eager" : "lazy"}
+                onError={(event) => {
+                  event.currentTarget.style.display = "none";
+                }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4">
+              <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute bottom-4 left-4 z-30">
                 {slide.premium ? (
                   <span className="inline-flex items-center gap-1.5 bg-accent text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">
                     <Star size={11} className="fill-white" />

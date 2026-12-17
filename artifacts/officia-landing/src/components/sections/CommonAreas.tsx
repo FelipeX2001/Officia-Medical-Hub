@@ -16,17 +16,17 @@ import {
 
 export default function CommonAreas() {
   const areas = [
-    { title: "Area de recepcion", icon: <Armchair className="w-8 h-8 text-accent" /> },
+    { title: "Área de recepción", icon: <Armchair className="w-8 h-8 text-accent" /> },
     { title: "Sala de espera amplia y moderna", icon: <Sofa className="w-8 h-8 text-accent" /> },
     { title: "Stand para venta de productos", icon: <ShoppingBag className="w-8 h-8 text-accent" /> },
-    { title: "Area de cafeteria", description: "(microondas, frigobar)", icon: <Coffee className="w-8 h-8 text-accent" /> },
-    { title: "Area de esterilizacion", description: "(autoclave 23L, lavadora ultrasonica)", icon: <SprayCan className="w-8 h-8 text-accent" /> },
-    { title: "Area de lockers", icon: <Lock className="w-8 h-8 text-accent" /> },
+    { title: "Área de cafetería", description: "(microondas, frigobar)", icon: <Coffee className="w-8 h-8 text-accent" /> },
+    { title: "Área de esterilización", description: "(autoclave de 23 L, lavadora ultrasónica)", icon: <SprayCan className="w-8 h-8 text-accent" /> },
+    { title: "Área de lockers", icon: <Lock className="w-8 h-8 text-accent" /> },
     { title: "Sala de reuniones y capacitaciones", icon: <Users className="w-8 h-8 text-accent" /> },
     { title: "Estacionamiento para doctores", icon: <Car className="w-8 h-8 text-accent" /> },
     { title: "Espacios instagrameables", icon: <Camera className="w-8 h-8 text-accent" /> },
     { title: "SS.HH. y vestuarios", icon: <Bath className="w-8 h-8 text-accent" /> },
-    { title: "Area de cowork y estudio", icon: <Laptop className="w-8 h-8 text-accent" /> },
+    { title: "Área de coworking y estudio", icon: <Laptop className="w-8 h-8 text-accent" /> },
     { title: "Lounge y terraza exterior", icon: <Sun className="w-8 h-8 text-accent" /> }
   ];
 
@@ -54,10 +54,10 @@ export default function CommonAreas() {
           className="text-center max-w-3xl mx-auto mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            Areas Comunes
+            Áreas comunes
           </h2>
           <p className="text-white/70 text-lg">
-            Doce espacios disenados para que trabajes comodo, productivo y siempre bien acompanado.
+            Doce espacios diseñados para que trabajes cómodo, seas productivo y siempre estés bien acompañado.
           </p>
         </motion.div>
 

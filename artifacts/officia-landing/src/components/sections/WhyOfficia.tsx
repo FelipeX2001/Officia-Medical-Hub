@@ -5,25 +5,25 @@ export default function WhyOfficia() {
   const cards = [
     {
       title: "Calidad",
-      description: "Oficinas INDEPENDIENTES disponibles sin burocracia, para que puedas concentrarte en la atencion del paciente.",
+      description: "Oficinas independientes disponibles sin burocracia, para que puedas concentrarte en la atención de tus pacientes.",
       icon: <Star className="w-8 h-8 text-accent" />,
       featured: false
     },
     {
-      title: "Economia",
+      title: "Economía",
       description: "Reserva una oficina de acuerdo a tu demanda laboral (pago por uso).",
       icon: <PiggyBank className="w-8 h-8 text-accent" />,
       featured: false
     },
     {
       title: "Practicidad",
-      description: "Olvidate de las facturas de luz, cuotas de mantenimiento y renta fija.",
+      description: "Olvídate de las facturas de luz, las cuotas de mantenimiento y la renta fija.",
       icon: <Clock className="w-8 h-8 text-accent" />,
       featured: false
     },
     {
-      title: "Organizacion",
-      description: "Cuenta con nuestro propio equipo de limpieza, recepcion y secretaria.",
+      title: "Organización",
+      description: "Cuenta con nuestro equipo de limpieza, recepción y secretaría.",
       icon: <Users className="w-8 h-8 text-accent" />,
       featured: false
     },
@@ -35,13 +35,13 @@ export default function WhyOfficia() {
     },
     {
       title: "Libertad",
-      description: "Cita a tus pacientes segun tu demanda laboral y estilo de vida.",
+      description: "Programa tus citas según tu demanda laboral y estilo de vida.",
       icon: <Bird className="w-8 h-8 text-accent" />,
       featured: false
     },
     {
-      title: "Tecnologia Incluida",
-      description: "Software clinico, agenda, expedientes y dictado por IA sin costo adicional.",
+      title: "Tecnología incluida",
+      description: "Software clínico, agenda, expedientes y dictado por IA sin costo adicional.",
       icon: <Laptop className="w-8 h-8 text-white" />,
       featured: true
     }
@@ -71,7 +71,7 @@ export default function WhyOfficia() {
           className="text-center max-w-3xl mx-auto mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-primary mb-6">
-            Por que alquilar tu consultorio en un coworking
+            ¿Por qué alquilar tu consultorio en un coworking?
           </h2>
         </motion.div>
 

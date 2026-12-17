@@ -38,33 +38,33 @@ export default function AIVoice() {
           >
             <h3 className="text-2xl font-bold mb-8 flex items-center gap-3">
               <FileText className="text-accent" />
-              Historia clinica por voz
+              Historia clínica por voz
             </h3>
             <ul className="space-y-6">
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 text-accent flex items-center justify-center font-bold">1</div>
                 <div>
-                  <h4 className="font-semibold text-lg flex items-center gap-2 mb-1">Pulsa el microfono y dicta la consulta <Mic size={16} className="text-white/50" /></h4>
+                  <h4 className="font-semibold text-lg flex items-center gap-2 mb-1">Pulsa el micrófono y dicta la consulta <Mic size={16} className="text-white/50" /></h4>
                 </div>
               </li>
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 text-accent flex items-center justify-center font-bold">2</div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">La IA transcribe en espanol</h4>
-                  <p className="text-white/60">Con diarizacion (separa hablantes).</p>
+                  <h4 className="font-semibold text-lg mb-1">La IA transcribe en español</h4>
+                  <p className="text-white/60">Con diarización (separa a los hablantes).</p>
                 </div>
               </li>
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 text-accent flex items-center justify-center font-bold">3</div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Estructuracion automatica</h4>
-                  <p className="text-white/60">El sistema estructura la nota en Transcripcion Literal y Anamnesis.</p>
+                  <h4 className="font-semibold text-lg mb-1">Estructuración automática</h4>
+                  <p className="text-white/60">El sistema estructura la nota en transcripción literal y anamnesis.</p>
                 </div>
               </li>
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-accent/20 text-accent flex items-center justify-center font-bold">4</div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1 flex items-center gap-2">Tu revisas y guardas. Listo. <CheckCircle2 size={16} className="text-emerald-500" /></h4>
+                  <h4 className="font-semibold text-lg mb-1 flex items-center gap-2">Tú revisas y guardas. ¡Listo! <CheckCircle2 size={16} className="text-emerald-500" /></h4>
                 </div>
               </li>
             </ul>
@@ -87,28 +87,28 @@ export default function AIVoice() {
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-sky-500/20 text-sky-500 flex items-center justify-center font-bold">1</div>
                 <div>
                   <h4 className="font-semibold text-lg mb-1">Dicta los hallazgos</h4>
-                  <p className="text-white/60">Menciona pieza, superficie y diagnostico.</p>
+                  <p className="text-white/60">Menciona la pieza, la superficie y el diagnóstico.</p>
                 </div>
               </li>
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-sky-500/20 text-sky-500 flex items-center justify-center font-bold">2</div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Conversion inteligente</h4>
-                  <p className="text-white/60">La IA convierte tu voz en acciones validadas contra el catalogo de la clinica.</p>
+                  <h4 className="font-semibold text-lg mb-1">Conversión inteligente</h4>
+                  <p className="text-white/60">La IA convierte tu voz en acciones validadas con el catálogo de la clínica.</p>
                 </div>
               </li>
               <li className="flex gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-sky-500/20 text-sky-500 flex items-center justify-center font-bold">3</div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Revision y guardado</h4>
-                  <p className="text-white/60">Revisas las acciones propuestas, las aplicas en el odontograma y decides cuando guardar.</p>
+                  <h4 className="font-semibold text-lg mb-1">Revisión y guardado</h4>
+                  <p className="text-white/60">Revisa las acciones propuestas, aplícalas en el odontograma y decide cuándo guardarlas.</p>
                 </div>
               </li>
             </ul>
             
             <div className="mt-10 p-5 bg-sky-500/10 border border-sky-500/20 rounded-xl">
               <p className="text-sm font-medium text-sky-200">
-                <strong className="text-sky-400">Innovacion clave:</strong> el odontograma por voz aprende del catalogo real de la clinica, no de un generico de internet.
+                <strong className="text-sky-400">Innovación clave:</strong> el odontograma por voz aprende del catálogo real de la clínica, no de uno genérico de internet.
               </p>
             </div>
           </motion.div>
@@ -122,7 +122,7 @@ export default function AIVoice() {
           className="text-center"
         >
           <p className="text-sm text-white/40 max-w-4xl mx-auto flex items-center justify-center gap-2">
-            <Database size={14} /> ElevenLabs Scribe (speech-to-text) + Deepseek (estructuracion con LLM). Todo procesado en servidor — tus datos clinicos jamas salen sin proteccion.
+            <Database size={14} /> ElevenLabs Scribe (transcripción de voz) + Deepseek (estructuración con LLM). Todo se procesa en el servidor: tus datos clínicos nunca quedan desprotegidos.
           </p>
         </motion.div>
       </div>
